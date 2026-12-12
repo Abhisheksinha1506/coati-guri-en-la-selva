@@ -1,5 +1,7 @@
 # Coati Guri en la Selva
 
+![Concept art: Guri the ring-tailed coati trots along a river clearing past fruit, a toucan and a dozing jaguar.](docs/concept-art.svg)
+
 ## Overview
 
 Coati Guri en la Selva ("Coati Guri in the Jungle") is a Spanish-language

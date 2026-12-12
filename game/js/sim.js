@@ -1,5 +1,4 @@
 'use strict';
-// Coati Guri en la Selva tribute — sim core. Kid-friendly jungle explorer.
 const SIM = (() => {
   const W = () => DATA.world.w, H = () => DATA.world.h;
   function create() {

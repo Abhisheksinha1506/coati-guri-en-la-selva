@@ -1,5 +1,8 @@
-kids
 educational
-jungle
 exploration
-fan-remake
+jungle
+kids
+fan-game
+browser-game
+html5-canvas
+javascript

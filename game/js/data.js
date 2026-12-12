@@ -1,7 +1,5 @@
 'use strict';
-// Coati Guri en la Selva — fan tribute.
-// Evidence: Spanish demo installer "guri-demo_setup.exe"; title = "Coati
-// Guri in the Jungle"; docs suggest children's educational jungle game.
+// Tito in the Jungle"; docs suggest children's educational jungle game.
 // Original kid-friendly jungle explorer: collect, learn, reach the portal.
 const DATA = {
   world: { w: 1800, h: 1200 },
@@ -16,7 +14,7 @@ const DATA = {
   ],
   // collectible kinds: fact cards for kids
   kinds: {
-    fruit:  { name: 'Fruta',  color: '#ff7043', score: 10, fact: 'Los coatíes comen frutas, huevos e insectos. ¡A Guri le encantan los mangos!' },
+    fruit:  { name: 'Fruta',  color: '#ff7043', score: 10, fact: 'Los coatíes comen frutas, huevos e insectos. ¡A Tito le encantan los mangos!' },
     bird:   { name: 'Ave',    color: '#29b6f6', score: 15, fact: 'El tucán usa su pico grande para alcanzar frutas en las ramas altas.' },
     mammal: { name: 'Animal', color: '#ab47bc', score: 20, fact: 'El jaguar es el felino más grande de América. El coatí es su primo lejano.' },
     bug:    { name: 'Insecto',color: '#ffee58', score: 5,  fact: '¡Las mariposas monarca vuelan miles de kilómetros cada año!' },

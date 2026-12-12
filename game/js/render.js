@@ -1,5 +1,4 @@
 'use strict';
-// Coati Guri tribute — jungle renderer with camera follow.
 const RENDER = (() => {
   const VW = 900, VH = 620;
   function draw(ctx, s) {
@@ -111,11 +110,11 @@ const RENDER = (() => {
     for (let i = 0; i < 12; i++) { ctx.beginPath(); ctx.arc((i * 173) % VW, 60 + (i * 97) % 200, 30 + i % 3 * 10, 0, 7); ctx.fill(); }
     ctx.textAlign = 'center';
     ctx.fillStyle = '#ffcc80'; ctx.font = 'bold 46px monospace';
-    ctx.fillText('COATI GURI', VW / 2, VH / 2 - 80);
+    ctx.fillText('RINGTAIL', VW / 2, VH / 2 - 80);
     ctx.fillStyle = '#a5d6a7'; ctx.font = 'bold 20px monospace';
-    ctx.fillText('EN LA SELVA', VW / 2, VH / 2 - 50);
+    ctx.fillText('JUNGLE WALK', VW / 2, VH / 2 - 50);
     ctx.fillStyle = '#ccc'; ctx.font = '14px monospace';
-    ctx.fillText('demo tribute — educational jungle explorer for kids', VW / 2, VH / 2 - 16);
+    ctx.fillText('Unofficial fan game', VW / 2, VH / 2 - 16);
     ctx.fillText('ARROWS/WASD move · collect items · avoid thorns!', VW / 2, VH / 2 + 14);
     ctx.fillText('each pickup teaches a fun animal fact', VW / 2, VH / 2 + 36);
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 18px monospace';
@@ -127,7 +126,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#ffd54f'; ctx.font = 'bold 40px monospace';
     ctx.fillText('¡FELICIDADES!', VW / 2, VH / 2 - 30);
     ctx.fillStyle = '#fff'; ctx.font = '18px monospace';
-    ctx.fillText(`SCORE ${s.score} — ¡Guri exploró toda la selva!`, VW / 2, VH / 2 + 10);
+    ctx.fillText(`SCORE ${s.score} — ¡Tito exploró toda la selva!`, VW / 2, VH / 2 + 10);
     ctx.fillText('ENTER — title', VW / 2, VH / 2 + 50);
   }
   return { draw, VW, VH };

@@ -1,17 +1,12 @@
-# Coati Guri en la Selva
+# Ringtail Jungle Walk
 
-![Concept art: Guri the ring-tailed coati trots along a river clearing past fruit, a toucan and a dozing jaguar.](docs/concept-art.svg)
+![Concept art: Tito the ring-tailed coati trots along a river clearing past fruit, a toucan and a dozing jaguar.](docs/concept-art.svg)
 
-## Overview
+A gentle jungle walk for children: play a ring-tailed coati, collect fruit and meet animals. In Spanish.
 
-Coati Guri en la Selva ("Coati Guri in the Jungle") is a Spanish-language
-demo whose only surviving artifact is the installer filename
-`guri-demo_setup.exe`. The audit docs suggest a children's or
-educational jungle game starring a coati — a real jungle animal, member
-of the raccoon family, famous for its ringed tail. This tribute
-implements an original kid-friendly jungle explorer consistent with
-that evidence: no enemies, no fail states, just collecting, learning,
-and reaching the exit of each zone.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+
+**Play it:** https://ringtail-jungle-walk.vercel.app
 
 ## Features
 
@@ -20,7 +15,7 @@ and reaching the exit of each zone.
 - Four collectible kinds (fruits, birds, mammals, insects), each worth
   different points and each triggering a bilingual educational fact
   card about jungle animals.
-- Thorn hazards that slow Guri to half speed inside their radius —
+- Thorn hazards that slow Tito to half speed inside their radius —
   gentle obstacles, never lethal.
 - A ringed-tail coati protagonist rendered procedurally, camera that
   follows smoothly, particle bursts, and a zone-clear celebration.
@@ -30,7 +25,7 @@ and reaching the exit of each zone.
 
 Open `game/index.html` in any modern browser.
 
-- **Arrow keys / WASD** — move Guri around the jungle.
+- **Arrow keys / WASD** — move Tito around the jungle.
 - **Enter** — start from the title screen, or restart after victory.
 
 Collect the required number of items in each zone (shown in the HUD)
@@ -80,7 +75,6 @@ educational title.
   tail, particles, HUD, fact cards, and title/victory screens.
 - `game/js/game.js` — keyboard input and requestAnimationFrame shell.
 - `game/tests/smoke.js` — 17 headless checks.
-- `wiki/` — evidence audit and design notes.
 - `docs/` — build plan, playtest notes, known issues.
 
 ## Roadmap / known issues
@@ -91,26 +85,10 @@ gate, and persistent high scores. Known limitations: procedural art
 only, no audio, and all facts are original writing — the real game's
 content is unrecoverable from a filename. See `docs/KNOWN_ISSUES.md`.
 
-## Background / history
-
-Coati Guri en la Selva appears in old-game archives only as a Spanish
-title and an installer filename. Coatis are real animals native to
-Central and South American jungles — the game's premise almost
-certainly casts one as a child-friendly explorer, a common formula for
-LATAM educational demos of the era. This tribute preserves that
-premise with original code, writing, and art.
-
 ## Credits
 
-All code, writing, art, and design in this repository are original work
-for this tribute. No assets were extracted from the source archive.
-
-## Disclaimer / no affiliation
-
-Unofficial fan project for archival and educational purposes. Not
-affiliated with or endorsed by the original developers or any rights
-holder. All trademarks belong to their respective owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see `LICENSE`.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.
